@@ -15,7 +15,7 @@ def test_is_client_depot():
     assert_(not client.is_depot())
 
     depot = Activity(ActivityType.DEPOT, 0)
-    assert_(not depot.is_client())
+    assert_(not depot.is_client())          
     assert_(depot.is_depot())
 
 

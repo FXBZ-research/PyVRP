@@ -2,11 +2,7 @@
 name = "pyvrp"
 version = "0.14.0a0"
 description = "A state-of-the-art vehicle routing problem solver."
-authors = [
-    { name = "Niels Wouda", email = "nielswouda@gmail.com" },
-    { name = "Leon Lan", email = "leon.lanyidong@gmail.com" },
-    { name = "Wouter Kool", email = "wouter.kool@ortec.com" },
-]
+
 license = "MIT"
 license-files = ["LICENSE.md"]
 readme = "README.md"

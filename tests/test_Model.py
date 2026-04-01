@@ -1,5 +1,5 @@
 import numpy as np
-import pytest
+
 from numpy.testing import assert_, assert_equal, assert_raises
 
 from pyvrp import (
